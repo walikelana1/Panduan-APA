@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering APA Style - Panduan Sitasi Akademik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+
+        .citation-box {
+            background: #f8fafc;
+            border-left: 4px solid #3b82f6;
+            padding: 1rem;
+            margin: 1rem 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-graduation-cap text-blue-600 text-2xl"></i>
+                    <span class="font-bold text-xl tracking-tight">PakarAPA</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#pengenalan" class="hover:text-blue-600 font-medium">Pengenalan</a>
+                    <a href="#dalam-teks" class="hover:text-blue-600 font-medium">Dalam Teks</a>
+                    <a href="#rujukan" class="hover:text-blue-600 font-medium">Senarai Rujukan</a>
+                    <a href="#penjana" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Alat Penjana</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Kuasai Gaya Rujukan APA 7th Edition</h1>
+            <p class="text-xl opacity-90 mb-8">Panduan lengkap penulisan akademik yang sistematik, profesional, dan bebas plagiarisme.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#dalam-teks" class="bg-white text-blue-900 px-6 py-3 rounded-full font-bold hover:bg-opacity-90 transition">Mula Belajar</a>
+                <a href="#penjana" class="bg-blue-500 bg-opacity-30 border border-white text-white px-6 py-3 rounded-full font-bold hover:bg-opacity-40 transition">Cuba Alat Penjana</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-12">
+        
+        <!-- Section: Pengenalan -->
+        <section id="pengenalan" class="mb-20">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6 flex items-center">
+                        <span class="bg-blue-100 text-blue-600 p-2 rounded-lg mr-3"><i class="fas fa-info-circle"></i></span>
+                        Apa Itu APA?
+                    </h2>
+                    <p class="text-lg leading-relaxed text-slate-600 mb-4">
+                        Gaya APA (American Psychological Association) adalah format piawai yang paling banyak digunakan dalam bidang Sains Sosial, Pendidikan, dan Perniagaan.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+                        <div class="p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <h3 class="font-bold text-blue-600 mb-2">Integriti</h3>
+                            <p class="text-sm">Menghargai sumbangan idea penulis asal.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <h3 class="font-bold text-blue-600 mb-2">Ketepatan</h3>
+                            <p class="text-sm">Memudahkan pembaca mencari sumber rujukan asal.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-blue-50 p-8 rounded-3xl border-2 border-dashed border-blue-200">
+                        <h4 class="font-bold text-center mb-4 text-blue-800 underline">Struktur Utama</h4>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <span><strong>Sitasi Dalam Teks:</strong> Digunakan di dalam perenggan (Penulis, Tahun).</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <span><strong>Senarai Rujukan:</strong> Senarai penuh di akhir dokumen.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: In-text Citation -->
+        <section id="dalam-teks" class="mb-20">
+            <h2 class="text-3xl font-bold mb-8 text-center">Sitasi Dalam Teks</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-md">
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">1. Penulis Tunggal</h3>
+                    <p class="mb-4 text-slate-600">Gunakan nama keluarga (surname) dan tahun penerbitan.</p>
+                    <div class="space-y-3">
+                        <div class="bg-slate-50 p-3 rounded-lg">
+                            <p class="text-xs font-semibold text-slate-400 uppercase">Format Naratif</p>
+                            <p class="italic">"Menurut <strong>Zaid (2023)</strong>, pendidikan digital adalah masa depan..."</p>
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded-lg">
+                            <p class="text-xs font-semibold text-slate-400 uppercase">Format Parentetik</p>
+                            <p class="italic">"Pendidikan digital adalah masa depan <strong>(Zaid, 2023)</strong>."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-md">
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">2. Dua atau Lebih Penulis</h3>
+                    <p class="mb-4 text-slate-600">Gunakan '&' bagi parentetik dan 'dan' bagi naratif.</p>
+                    <div class="space-y-3">
+                        <div class="bg-slate-50 p-3 rounded-lg">
+                            <p class="text-xs font-semibold text-slate-400 uppercase">Dua Penulis</p>
+                            <p class="italic">"(Ali & Bakar, 2022)"</p>
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded-lg">
+                            <p class="text-xs font-semibold text-slate-400 uppercase">Tiga atau Lebih</p>
+                            <p class="italic">"(Chen et al., 2021)" — Gunakan 'et al.' bermula dari penulis pertama.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Reference List (Tabs) -->
+        <section id="rujukan" class="mb-20">
+            <h2 class="text-3xl font-bold mb-8 text-center">Format Senarai Rujukan</h2>
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-100">
+                <div class="flex flex-wrap border-b">
+                    <button onclick="showTab('buku')" class="tab-btn px-6 py-4 font-bold text-sm focus:outline-none transition border-b-2 border-blue-600 text-blue-600" id="btn-buku">Buku</button>
+                    <button onclick="showTab('jurnal')" class="tab-btn px-6 py-4 font-bold text-sm focus:outline-none transition border-b-2 border-transparent text-slate-500 hover:text-blue-600" id="btn-jurnal">Jurnal</button>
+                    <button onclick="showTab('web')" class="tab-btn px-6 py-4 font-bold text-sm focus:outline-none transition border-b-2 border-transparent text-slate-500 hover:text-blue-600" id="btn-web">Laman Web</button>
+                </div>
+                
+                <div class="p-8">
+                    <!-- Buku Tab -->
+                    <div id="tab-buku" class="tab-content active">
+                        <div class="flex flex-col md:flex-row gap-8">
+                            <div class="md:w-1/2">
+                                <h4 class="font-bold text-lg mb-4">Formula Buku</h4>
+                                <div class="citation-box">
+                                    Nama Keluarga, I. I. (Tahun). <em>Judul buku italic</em>. Penerbit.
+                                </div>
+                            </div>
+                            <div class="md:w-1/2">
+                                <h4 class="font-bold text-lg mb-4">Contoh</h4>
+                                <p class="text-slate-700 bg-blue-50 p-4 rounded-lg italic">
+                                    Aziz, N. H. (2020). <em>Sains data untuk pemula</em>. Dewan Bahasa dan Pustaka.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Jurnal Tab -->
+                    <div id="tab-jurnal" class="tab-content">
+                        <div class="flex flex-col md:flex-row gap-8">
+                            <div class="md:w-1/2">
+                                <h4 class="font-bold text-lg mb-4">Formula Jurnal</h4>
+                                <div class="citation-box">
+                                    Penulis, A. A. (Tahun). Judul artikel. <em>Judul Jurnal</em>, <em>Vol</em>(No), Muka surat. DOI/URL
+                                </div>
+                            </div>
+                            <div class="md:w-1/2">
+                                <h4 class="font-bold text-lg mb-4">Contoh</h4>
+                                <p class="text-slate-700 bg-blue-50 p-4 rounded-lg italic">
+                                    Tan, L. S. (2021). Kesan pandemik terhadap ekonomi digital. <em>Jurnal Ekonomi Malaysia</em>, <em>55</em>(2), 45-60. https://doi.org/10.1234/jem.v55i2
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Tab -->
+                    <div id="tab-web" class="tab-content">
+                        <div class="flex flex-col md:flex-row gap-8">
+                            <div class="md:w-1/2">
+                                <h4 class="font-bold text-lg mb-4">Formula Laman Web</h4>
+                                <div class="citation-box">
+                                    Nama Organisasi. (Tahun, Tarikh). <em>Judul halaman</em>. URL
+                                </div>
+                            </div>
+                            <div class="md:w-1/2">
+                                <h4 class="font-bold text-lg mb-4">Contoh</h4>
+                                <p class="text-slate-700 bg-blue-50 p-4 rounded-lg italic">
+                                    Kementerian Kesihatan Malaysia. (2022, 15 Mac). <em>Laporan statistik kesihatan komuniti</em>. https://www.moh.gov.my/statistik-2022
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Citation Generator (Interactive) -->
+        <section id="penjana" class="bg-slate-900 text-white p-8 md:p-12 rounded-3xl shadow-2xl mb-20">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold mb-4 text-center">Alat Penjana Sitasi Ringkas</h2>
+                <p class="text-slate-400 text-center mb-8">Masukkan butiran buku anda di bawah untuk menjana rujukan gaya APA secara automatik.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Nama Keluarga Penulis</label>
+                        <input type="text" id="author" placeholder="Contoh: Hamdan" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Inisial Nama (Contoh: A. B.)</label>
+                        <input type="text" id="initials" placeholder="Contoh: M. S." class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Tahun Terbit</label>
+                        <input type="number" id="year" placeholder="2024" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Judul Buku</label>
+                        <input type="text" id="title" placeholder="Judul Buku..." class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-medium mb-2">Nama Penerbit</label>
+                        <input type="text" id="publisher" placeholder="Contoh: Oxford Press" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+                </div>
+
+                <button onclick="generateCitation()" class="w-full mt-8 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg transition shadow-lg flex items-center justify-center">
+                    <i class="fas fa-magic mr-2"></i> Jana Rujukan
+                </button>
+
+                <div id="result-box" class="hidden mt-8 p-6 bg-slate-800 rounded-xl border border-blue-500/30">
+                    <p class="text-xs text-blue-400 font-bold mb-2 uppercase tracking-widest">Keputusan Penjana:</p>
+                    <p id="citation-result" class="text-lg italic font-serif leading-relaxed"></p>
+                    <button onclick="copyToClipboard()" class="mt-4 text-sm text-slate-400 hover:text-white flex items-center">
+                        <i class="fas fa-copy mr-1"></i> Salin ke Papan Klip
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Tips -->
+        <section class="grid md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-blue-50 p-6 rounded-2xl border border-blue-100">
+                <h3 class="font-bold text-blue-800 mb-3"><i class="fas fa-lightbulb mr-2"></i>Tips #1: Hanging Indent</h3>
+                <p class="text-sm text-slate-600">Dalam senarai rujukan, setiap baris kedua dan seterusnya perlu dijarakkan ke dalam (0.5 inci).</p>
+            </div>
+            <div class="bg-green-50 p-6 rounded-2xl border border-green-100">
+                <h3 class="font-bold text-green-800 mb-3"><i class="fas fa-sort-alpha-down mr-2"></i>Tips #2: Susunan Abjad</h3>
+                <p class="text-sm text-slate-600">Susun senarai rujukan anda mengikut abjad nama keluarga penulis pertama.</p>
+            </div>
+            <div class="bg-orange-50 p-6 rounded-2xl border border-orange-100">
+                <h3 class="font-bold text-orange-800 mb-3"><i class="fas fa-exclamation-triangle mr-2"></i>Tips #3: DOI</h3>
+                <p class="text-sm text-slate-600">Sentiasa sertakan Digital Object Identifier (DOI) untuk rujukan jurnal jika ada.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t py-12 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="flex justify-center items-center space-x-2 mb-6">
+                <i class="fas fa-graduation-cap text-blue-600 text-xl"></i>
+                <span class="font-bold text-lg">PakarAPA</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">Dibangunkan sebagai alat bantu mengajar penulisan akademik Malaysia.</p>
+            <div class="flex justify-center space-x-4 mb-8">
+                <a href="#" class="text-slate-400 hover:text-blue-600 transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-slate-400 hover:text-blue-600 transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-slate-400 hover:text-blue-600 transition"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p class="text-xs text-slate-400">&copy; 2024 PakarAPA. Berdasarkan Manual Gaya APA Edisi ke-7.</p>
+        </div>
+    </footer>
+
+    <!-- Notification system -->
+    <div id="toast" class="fixed bottom-4 right-4 bg-green-600 text-white px-6 py-3 rounded-lg shadow-2xl transform translate-y-20 transition-transform duration-300 pointer-events-none">
+        Berjaya disalin ke papan klip!
+    </div>
+
+    <script>
+        // Tab functionality
+        function showTab(tabId) {
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            // Remove active style from all buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('border-blue-600', 'text-blue-600');
+                btn.classList.add('border-transparent', 'text-slate-500');
+            });
+            
+            // Show current tab
+            document.getElementById('tab-' + tabId).classList.add('active');
+            // Style current button
+            const activeBtn = document.getElementById('btn-' + tabId);
+            activeBtn.classList.add('border-blue-600', 'text-blue-600');
+            activeBtn.classList.remove('border-transparent', 'text-slate-500');
+        }
+
+        // Citation Generator Logic
+        function generateCitation() {
+            const author = document.getElementById('author').value.trim();
+            const initials = document.getElementById('initials').value.trim();
+            const year = document.getElementById('year').value.trim();
+            const title = document.getElementById('title').value.trim();
+            const publisher = document.getElementById('publisher').value.trim();
+
+            if (!author || !year || !title || !publisher) {
+                alert("Sila isi semua ruangan yang wajib.");
+                return;
+            }
+
+            // Capitalize first letter of title (Sentence case is APA standard)
+            const formattedTitle = title.charAt(0).toUpperCase() + title.slice(1).toLowerCase();
+            
+            const citation = `${author}, ${initials} (${year}). <em>${formattedTitle}</em>. ${publisher}.`;
+            
+            const resultBox = document.getElementById('result-box');
+            const resultText = document.getElementById('citation-result');
+            
+            resultText.innerHTML = citation;
+            resultBox.classList.remove('hidden');
+            
+            // Smooth scroll to result
+            resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        // Copy functionality
+        function copyToClipboard() {
+            const text = document.getElementById('citation-result').innerText;
+            const tempInput = document.createElement("textarea");
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            // Toast notification
+            const toast = document.getElementById('toast');
+            toast.classList.remove('translate-y-20');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
